@@ -1,12 +1,12 @@
 {
- "version": "2026.12.01-0753",
- "generated": "2026-12-01T07:34:37+00:00",
- "prices_checked": "2026-12-01T07:34:37+00:00",
+ "version": "2027.01.01-1607",
+ "generated": "2027-01-01T15:51:25+00:00",
+ "prices_checked": "2027-01-01T15:51:25+00:00",
  "parts": 772,
  "offers": 1724,
  "offer_stats": {
-  "updated": 1115,
-  "gone": 8,
+  "updated": 1105,
+  "gone": 18,
   "redirected": 0,
   "variant_missing": 1,
   "errors": 0,
@@ -18,20 +18,20 @@
  "stores": {
   "rdq": {
    "name": "RaceDayQuads",
-   "products": 4855
+   "products": 4884
   },
   "newbee": {
    "name": "NewBeeDrone",
-   "products": 1605
+   "products": 1609
   },
   "five33": {
    "name": "FlyFive33",
-   "products": 782
+   "products": 788
   },
   "getfpv": {
    "name": "GetFPV",
    "products": 0
   }
  },
- "catalog_listings": 7004
+ "catalog_listings": 7044
 }
